@@ -1,0 +1,5 @@
+## Dataset
+
+The dataset used in this project can be downloaded from the following link:
+
+[Download E-commerce Dataset](https://www.kaggle.com/datasets/narendrabariha/e-commerce-target-sales-dataset)
